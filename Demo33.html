@@ -1,0 +1,95 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="Demo33.css">
+    </head>
+    <body>
+        <div id="outer">
+            <div id="header">
+                <div id="top">
+                    <div class="t1">
+                        <b class="textcolor">Codeprep</b> 24X7
+                    </div>
+                    <div class="t2">
+                        <b>Call Us</b><br>
+                        6398218762
+                    </div>
+                    <div class="t2">
+                        <b>Mail Us</b><br>
+                        shlokkurmi27@gmail.com
+                    </div>
+                    <div class="t2">
+                        <b>Address</b><br>
+                        Vikas Nagar Lucknow
+                    </div>
+                </div>
+                <div id="menu">
+                    <ul>
+                        <a href="#"><li>Home</li></a>
+                        <a href="#"><li>About Us</li></a>
+                        <a href="#"><li>Register</li></a>
+                        <a href="#"><li>Contact Us</li></a>
+                        <a href="#"><li>Services</li></a>
+                        <a href="#"><li>Gallery</li></a>
+                        <a href="#"><li>Pricing</li></a>
+                        <a href="#"><li>Login</li></a>
+                    </ul>
+                </div>
+            </div>
+            <div id="slider"><br>
+                <div id="h">Welcom to <b class="textcolor">CodePrep 24X7</b></div>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptas asperiores doloremque sit amet tempora praesentium velit cupiditate, dicta quisquam aperiam sequi temporibus similique provident deleniti explicabo ut neque! Minus, omnis!
+                </p>
+                <button class="btn">Register Now</button>
+            </div>
+            <div id="Services">
+                <div class="s">
+                    <b>Title 1</b><br>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quia ratione possimus quo iusto accusantium deleniti voluptas incidunt voluptate reiciendis! Dolorem qui iure beatae aut cupiditate officiis tempora at quam consequatur.</p>
+                </div>
+                <div class="s">
+                    <b>Title 2</b><br>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quia ratione possimus quo iusto accusantium deleniti voluptas incidunt voluptate reiciendis! Dolorem qui iure beatae aut cupiditate officiis tempora at quam consequatur.</p>
+                </div>
+                <div class="s">
+                    <b>Title 3</b><br>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quia ratione possimus quo iusto accusantium deleniti voluptas incidunt voluptate reiciendis! Dolorem qui iure beatae aut cupiditate officiis tempora at quam consequatur.</p>
+                </div>
+            </div>
+            <div id="about">
+                <div style="font-size: 30px; text-align: center;">About
+                    <b class="textcolor">Us</b></div>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolore, ex. Ex, inventore ut quo sit corrupti obcaecati quod facere eius dolorum incidunt eos voluptas dignissimos. Quibusdam tempore voluptates fugit ipsa.
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolore, ex. Ex, inventore ut quo sit corrupti obcaecati quod facere eius dolorum incidunt eos voluptas dignissimos. Quibusdam tempore voluptates fugit ipsa.
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolore, ex. Ex, inventore ut quo sit corrupti obcaecati quod facere eius dolorum incidunt eos voluptas dignissimos. Quibusdam tempore voluptates fugit ipsa.
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolore, ex. Ex, inventore ut quo sit corrupti obcaecati quod facere eius dolorum incidunt eos voluptas dignissimos. Quibusdam tempore voluptates fugit ipsa.
+                    </p>
+            </div>
+            <div id="gallery">
+                <center><b id="b">Gallery</b></center>
+                <div id="pic1">
+                    <center><img id="img1" src="image3.png" alt="Oh! Shit"></center>
+                </div>
+            </div>
+            <div id="contactus"></div>
+            <div id="ufooter"></div>
+            <div id="bfooter">
+                Designed and Developed By : Mr. Gangwar
+            </div>
+        </div>
+        <script>
+            var arr=["image3.png","image4.jpg","image5.jpg","image6.jpg","image7.jpg","image8.jpg"]
+            var i=0
+            function slider () {
+                var x=document.querySelector("#img1")
+                x.src=arr[i]
+                i++
+                if (i==6) {
+                    i=0
+                }
+            }
+            setInterval(slider, 2000)
+        </script>
+    </body>
+</html>

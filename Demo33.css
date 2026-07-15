@@ -1,0 +1,162 @@
+            #outer{
+                min-height: 1000px;
+                width: 1200px;
+                border: 1px solid black;
+                margin: 0px auto;
+            }
+            #header{
+                height: 120px;
+                width: 1200px;
+                background: whitesmoke;
+                padding-left: 150px;
+                padding-right: 150px;
+                box-sizing: border-box;
+            }
+            #top{
+                height: 80px;
+                width: 900px;
+                background: whitesmoke;
+            }
+            #menu{
+                height: 40px;
+                width: 900px;
+                background: rgba(0, 0, 0, .7);
+                border: 1px solid transparent;
+                box-sizing: border-box;
+            }
+            #slider{
+                width: 1200px;
+                height: 500px;
+                background:linear-gradient(rgba(0,0,0,.5)), url(image3.png);
+                background-size: cover;
+                background-attachment: fixed;
+                color: white;
+                padding-top: 100px;
+                padding-left: 150px;
+                padding-right: 150px;
+                box-sizing: border-box;
+            }
+            .t1{
+                height: 80px;
+                width: 300px;
+                background: whitesmoke;
+                float: left;
+                font-size: 37px;
+                text-align: center;
+                line-height: 80px;
+            }
+            .t2{
+                height: 80px;
+                width: 200px;
+                
+                float: left;
+                text-align: center;
+                padding-top: 23px;
+                box-sizing: border-box;
+            }
+            .bgcolor{
+                background: #FF1744;
+            }
+            .textcolor{
+                color: #FF1744;
+            }
+            #menu ul{
+                list-style-type: none;
+            }
+            #menu ul li{
+                height: 30px;
+                width: 95px;
+                text-align: center;
+                line-height: 30px;
+                float: left;
+                transform: translateY(-12px);
+                margin-right: 8px;
+                color: white;
+                font-weight: bold;
+                transition: all .5s;
+                border-radius: 50px;
+
+            }
+            #menu ul li:hover{
+                background: #FF1744;
+                transition: all .5s;
+            }
+            #h{
+                font-size: 75px;
+            }
+            .btn{
+                height: 45px;
+                width: 120px;
+                border: none;
+                background: #FF1744;
+                color:white;
+                border-radius: 50px;
+            }
+            #services{
+                height:250px;
+                width: 1200px;
+                padding-left: 150px;
+                padding-right: 150px;
+                box-sizing: border-box;
+            }
+            .s{
+                width: 280px;
+                height: 230px;
+                background: whitesmoke;
+                float: left;
+                margin:10px;
+                border-radius: 10px;
+                padding: 25px;
+                box-sizing: border-box;
+                transform: translateY(-80px);
+                text-align: justify;
+            }
+            #about{
+                min-height: 500px;
+                width: 1200px;
+                padding: 40px 150px;
+                box-sizing: border-box;
+                text-align: justify;
+            }
+            #gallery{
+                min-height: 600px;
+                width: 1200px;
+                background: #FF1744;
+                padding: 15px;
+                box-sizing: border-box;
+            }
+            #contactus{
+                min-height: 500px;
+                width: 1200px;
+            }
+            #ufooter{
+                background: black;
+                border-bottom: 1px solid #FF1744;
+            }
+            #bfooter{
+                background: black;
+                height: 45px;
+                width: 1200px;
+                text-align: center;
+                line-height: 45px;
+                font-size: 18px;
+                color: #FF1744;
+                font-weight: bold;
+            }
+            #pic1{
+                height: 500px;
+                width: 1170px;
+                border: 5px groove black;
+                padding: 10px;
+                box-sizing: border-box;
+                float: left;
+            }
+            #b {
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                font-size: 24px;
+                font-style: italic;
+                font-weight: bolder;
+            }
+            #img1 {
+                height: 480px;
+            }
